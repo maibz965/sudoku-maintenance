@@ -96,7 +96,7 @@ public class GridPanelView {
     private void addCellListeners(TextField cell, int row, int col) {
         cell.setOnKeyPressed(mainWindowController::handleArrowKeys);
         cell.setOnKeyReleased(mainWindowController::handleCellInput);
-        puzzle.getCellProperty(row, col).addListener((_, oldValue, newValue) ->
+        puzzle.getCellProperty(row, col).addListener((obs, oldValue, newValue) ->
                 System.out.println("Cell [" + row + "," + col + "] changed from " + oldValue + " to " + newValue));
     }
 

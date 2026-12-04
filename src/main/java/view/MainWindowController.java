@@ -1,11 +1,25 @@
 package view;
 
+import java.io.BufferedReader;
+import java.io.FileNotFoundException;
+import java.io.FileReader;
+import java.io.IOException;
+
 import controller.PuzzleController;
 import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
 import javafx.event.Event;
 import javafx.fxml.FXML;
-import javafx.scene.control.*;
+import javafx.scene.control.Alert;
+import javafx.scene.control.Button;
+import javafx.scene.control.ButtonBar;
+import javafx.scene.control.ButtonType;
+import javafx.scene.control.ChoiceDialog;
+import javafx.scene.control.Label;
+import javafx.scene.control.MenuButton;
+import javafx.scene.control.MenuItem;
+import javafx.scene.control.TextField;
+import javafx.scene.control.TextInputDialog;
 import javafx.scene.input.KeyEvent;
 import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
@@ -13,11 +27,6 @@ import javafx.stage.Window;
 import javafx.util.Duration;
 import model.entity.Puzzle;
 import repository.IRepository;
-
-import java.io.BufferedReader;
-import java.io.FileNotFoundException;
-import java.io.FileReader;
-import java.io.IOException;
 
 public class MainWindowController {
 
@@ -76,17 +85,17 @@ public class MainWindowController {
     }
 
     private void setupEventHandlers() {
-        newGameBtn.getItems().forEach(item -> item.setOnAction(_ -> handleNewGame(item)));
-        saveGameBtn.setOnAction(_ -> handleSave());
-        loadGameBtn.setOnAction(_ -> handleLoad());
-        undoBtn.setOnAction(_ -> handleUndo());
-        redoBtn.setOnAction(_ -> handleRedo());
-        resetBtn.setOnAction(_ -> handleReset());
-        showHintBtn.setOnAction(_ -> handleShowHint());
-        checkSolutionBtn.setOnAction(_ -> handleCheckSolution());
-        themesBtn.setOnAction(_ -> handleThemes());
-        aboutBtn.setOnAction(_ -> handleAbout());
-        exitBtn.setOnAction(_ -> handleExit());
+        newGameBtn.getItems().forEach(item -> item.setOnAction(event -> handleNewGame(item)));
+        saveGameBtn.setOnAction(event -> handleSave());
+        loadGameBtn.setOnAction(event -> handleLoad());
+        undoBtn.setOnAction(event -> handleUndo());
+        redoBtn.setOnAction(event -> handleRedo());
+        resetBtn.setOnAction(event -> handleReset());
+        showHintBtn.setOnAction(event -> handleShowHint());
+        checkSolutionBtn.setOnAction(event -> handleCheckSolution());
+        themesBtn.setOnAction(event -> handleThemes());
+        aboutBtn.setOnAction(event -> handleAbout());
+        exitBtn.setOnAction(event -> handleExit());
         numberButtons.getChildren().forEach(button -> button.setOnMouseClicked(this::handleButtonInput));
     }
 
@@ -99,7 +108,7 @@ public class MainWindowController {
     private void addFocusListenersToGrid() {
         sudokuGrid.getChildren().forEach(node -> {
             if (node instanceof TextField textField) {
-                textField.focusedProperty().addListener((_, _, newValue) -> {
+                textField.focusedProperty().addListener((obs, oldValue, newValue) -> {
                     if (newValue) {
                         lastFocused = textField;
                     }
@@ -109,7 +118,7 @@ public class MainWindowController {
     }
 
     private void setupAvailableHintsListener() {
-        puzzleController.getPuzzle().availableHintsProperty().addListener((_, _, newValue) -> {
+        puzzleController.getPuzzle().availableHintsProperty().addListener((obs, oldValue, newValue) -> {
             availableHintsLabel.setText("Available Hints: " + newValue);
             showHintBtn.setDisable(newValue.intValue() == 0);
         });
@@ -117,7 +126,7 @@ public class MainWindowController {
     }
 
     private void setupTimer() {
-        timer = new Timeline(new KeyFrame(Duration.seconds(1), _ -> updateTimer()));
+        timer = new Timeline(new KeyFrame(Duration.seconds(1), event -> updateTimer()));
         timer.setCycleCount(Timeline.INDEFINITE);
         startTimer();
     }
