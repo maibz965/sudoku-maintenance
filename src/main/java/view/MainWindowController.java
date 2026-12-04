@@ -76,17 +76,17 @@ public class MainWindowController {
     }
 
     private void setupEventHandlers() {
-        newGameBtn.getItems().forEach(item -> item.setOnAction(_ -> handleNewGame(item)));
-        saveGameBtn.setOnAction(_ -> handleSave());
-        loadGameBtn.setOnAction(_ -> handleLoad());
-        undoBtn.setOnAction(_ -> handleUndo());
-        redoBtn.setOnAction(_ -> handleRedo());
-        resetBtn.setOnAction(_ -> handleReset());
-        showHintBtn.setOnAction(_ -> handleShowHint());
-        checkSolutionBtn.setOnAction(_ -> handleCheckSolution());
-        themesBtn.setOnAction(_ -> handleThemes());
-        aboutBtn.setOnAction(_ -> handleAbout());
-        exitBtn.setOnAction(_ -> handleExit());
+        newGameBtn.getItems().forEach(item -> item.setOnAction(e -> handleNewGame(item)));
+        saveGameBtn.setOnAction(e -> handleSave());
+        loadGameBtn.setOnAction(e -> handleLoad());
+        undoBtn.setOnAction(e -> handleUndo());
+        redoBtn.setOnAction(e -> handleRedo());
+        resetBtn.setOnAction(e -> handleReset());
+        showHintBtn.setOnAction(e -> handleShowHint());
+        checkSolutionBtn.setOnAction(e -> handleCheckSolution());
+        themesBtn.setOnAction(e -> handleThemes());
+        aboutBtn.setOnAction(e -> handleAbout());
+        exitBtn.setOnAction(e -> handleExit());
         numberButtons.getChildren().forEach(button -> button.setOnMouseClicked(this::handleButtonInput));
     }
 
@@ -99,7 +99,7 @@ public class MainWindowController {
     private void addFocusListenersToGrid() {
         sudokuGrid.getChildren().forEach(node -> {
             if (node instanceof TextField textField) {
-                textField.focusedProperty().addListener((_, _, newValue) -> {
+                textField.focusedProperty().addListener((obs, oldValue, newValue) -> {
                     if (newValue) {
                         lastFocused = textField;
                     }
@@ -109,7 +109,7 @@ public class MainWindowController {
     }
 
     private void setupAvailableHintsListener() {
-        puzzleController.getPuzzle().availableHintsProperty().addListener((_, _, newValue) -> {
+        puzzleController.getPuzzle().availableHintsProperty().addListener((obs, oldValue, newValue) -> {
             availableHintsLabel.setText("Available Hints: " + newValue);
             showHintBtn.setDisable(newValue.intValue() == 0);
         });
@@ -117,7 +117,7 @@ public class MainWindowController {
     }
 
     private void setupTimer() {
-        timer = new Timeline(new KeyFrame(Duration.seconds(1), _ -> updateTimer()));
+        timer = new Timeline(new KeyFrame(Duration.seconds(1), e -> updateTimer()));
         timer.setCycleCount(Timeline.INDEFINITE);
         startTimer();
     }
