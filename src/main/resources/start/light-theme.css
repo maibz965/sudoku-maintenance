@@ -1,0 +1,28 @@
+/* Light theme for Sudoku. Colours only: fonts are set in code. */
+
+.root {
+    -fx-base: #ececec;
+    -fx-background: #f7f6f2;
+    -fx-control-inner-background: #ffffff;
+    -fx-accent: #2f6fd6;
+    -fx-focus-color: #2f6fd6;
+}
+
+#sudokuGrid {
+    -fx-background-color: #ffffff;
+}
+
+/* Numbers the player typed */
+#sudokuGrid .text-field {
+    -fx-text-fill: #2f6fd6;
+}
+
+/* Given numbers (cells that cannot be edited) */
+#sudokuGrid .text-field:readonly {
+    -fx-text-fill: #1c1c1c;
+}
+
+#sudokuGrid .text-field:focused {
+    -fx-border-color: #2f6fd6;
+    -fx-border-width: 2;
+}

@@ -4,11 +4,14 @@ import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
+import java.net.URL;
 
 import controller.PuzzleController;
 import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
+import javafx.collections.ListChangeListener;
 import javafx.event.Event;
+import javafx.scene.Scene;
 import javafx.fxml.FXML;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
@@ -23,6 +26,7 @@ import javafx.scene.control.TextInputDialog;
 import javafx.scene.input.KeyEvent;
 import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
+import javafx.stage.Stage;
 import javafx.stage.Window;
 import javafx.util.Duration;
 import model.entity.Puzzle;
@@ -68,6 +72,10 @@ public class MainWindowController {
     private TextField lastFocused;
     private GridPanelView gridPanelView;
 
+    private static final String LIGHT_THEME = "/start/light-theme.css";
+    private static final String DARK_THEME = "/start/dark-theme.css";
+    private boolean darkTheme = false;
+
     public MainWindowController() {}
 
     public void setRepository(IRepository repository) {
@@ -82,6 +90,7 @@ public class MainWindowController {
     private void initialize() {
         setupEventHandlers();
         setupTimer();
+        setupThemes();
     }
 
     private void setupEventHandlers() {
@@ -258,8 +267,43 @@ public class MainWindowController {
         showHintBtn.setDisable(true);
     }
 
+    private void setupThemes() {
+        updateThemesButtonText();
+        // Theme every window when it opens: the main window and dialogs (save, load, about, exit).
+        Window.getWindows().addListener((ListChangeListener<Window>) change -> {
+            while (change.next()) {
+                change.getAddedSubList().forEach(this::applyTheme);
+            }
+        });
+    }
+
     private void handleThemes() {
-        // Handle themes
+        darkTheme = !darkTheme;
+        Window.getWindows().forEach(this::applyTheme);
+        updateThemesButtonText();
+    }
+
+    private void applyTheme(Window window) {
+        Scene scene = window.getScene();
+        if (!(window instanceof Stage) || scene == null) {
+            return; // popups such as the New Game menu take their style from their owner window
+        }
+        String light = stylesheet(LIGHT_THEME);
+        String dark = stylesheet(DARK_THEME);
+        scene.getStylesheets().removeAll(light, dark);
+        String chosen = darkTheme ? dark : light;
+        if (chosen != null) {
+            scene.getStylesheets().add(chosen);
+        }
+    }
+
+    private String stylesheet(String path) {
+        URL url = getClass().getResource(path);
+        return url == null ? null : url.toExternalForm();
+    }
+
+    private void updateThemesButtonText() {
+        themesBtn.setText(darkTheme ? "Light theme" : "Dark theme");
     }
 
     private void handleAbout() {
