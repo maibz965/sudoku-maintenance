@@ -85,17 +85,17 @@ public class MainWindowController {
     }
 
     private void setupEventHandlers() {
-        newGameBtn.getItems().forEach(item -> item.setOnAction(event -> handleNewGame(item)));
-        saveGameBtn.setOnAction(event -> handleSave());
-        loadGameBtn.setOnAction(event -> handleLoad());
-        undoBtn.setOnAction(event -> handleUndo());
-        redoBtn.setOnAction(event -> handleRedo());
-        resetBtn.setOnAction(event -> handleReset());
-        showHintBtn.setOnAction(event -> handleShowHint());
-        checkSolutionBtn.setOnAction(event -> handleCheckSolution());
-        themesBtn.setOnAction(event -> handleThemes());
-        aboutBtn.setOnAction(event -> handleAbout());
-        exitBtn.setOnAction(event -> handleExit());
+        newGameBtn.getItems().forEach(item -> item.setOnAction(e -> handleNewGame(item)));
+        saveGameBtn.setOnAction(e -> handleSave());
+        loadGameBtn.setOnAction(e -> handleLoad());
+        undoBtn.setOnAction(e -> handleUndo());
+        redoBtn.setOnAction(e -> handleRedo());
+        resetBtn.setOnAction(e -> handleReset());
+        showHintBtn.setOnAction(e -> handleShowHint());
+        checkSolutionBtn.setOnAction(e -> handleCheckSolution());
+        themesBtn.setOnAction(e -> handleThemes());
+        aboutBtn.setOnAction(e -> handleAbout());
+        exitBtn.setOnAction(e -> handleExit());
         numberButtons.getChildren().forEach(button -> button.setOnMouseClicked(this::handleButtonInput));
     }
 
@@ -126,7 +126,7 @@ public class MainWindowController {
     }
 
     private void setupTimer() {
-        timer = new Timeline(new KeyFrame(Duration.seconds(1), event -> updateTimer()));
+        timer = new Timeline(new KeyFrame(Duration.seconds(1), e -> updateTimer()));
         timer.setCycleCount(Timeline.INDEFINITE);
         startTimer();
     }
