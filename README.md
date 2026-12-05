@@ -12,7 +12,7 @@ This project is a Sudoku game implemented in Java using JavaFX for the user inte
 - Timer to track the time spent on the puzzle
 
 ## Requirements
-- Java 22 or higher
+- Java 21
 - Maven 3.6.0 or higher
 
 ## Setup
@@ -30,6 +30,9 @@ This project is a Sudoku game implemented in Java using JavaFX for the user inte
 3. Run the application:
     ```sh
     mvn javafx:run
+    ```
+    ```sh
+    ./mvnw javafx:run
     ```
 
 ## Usage
