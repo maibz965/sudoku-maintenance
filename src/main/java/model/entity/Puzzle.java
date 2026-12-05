@@ -1,11 +1,12 @@
 package model.entity;
 
+import org.w3c.dom.Element;
+
 import javafx.beans.property.IntegerProperty;
 import javafx.beans.property.SimpleIntegerProperty;
 import model.grid.CompletedGrid;
 import model.grid.PuzzleGrid;
 import model.grid.SolutionGrid;
-import org.w3c.dom.Element;
 
 
 public class Puzzle {
@@ -109,14 +110,21 @@ public class Puzzle {
         int [][] completedGrid = this.completedGrid.getGrid();
         int [][] solutionGrid = this.solutionGrid.getGrid();
 
-        while (true){
-            int row = (int) (Math.random() * 9);
-            int col = (int) (Math.random() * 9);
-            if (completedGrid[row][col] == 0){
-                this.completedGrid.setCell(row, col, solutionGrid[row][col]);
-                break;
+                // collect every empty cell first, so the loop can never run forever
+        java.util.List<int[]> emptyCells = new java.util.ArrayList<>();
+        for (int row = 0; row < 9; row++) {
+            for (int col = 0; col < 9; col++) {
+                if (completedGrid[row][col] == 0) {
+                    emptyCells.add(new int[]{row, col});
+                }
             }
         }
+        if (emptyCells.isEmpty()) {
+            throw new IllegalStateException("No empty cells left to give a hint for");
+        }
+
+        int[] cell = emptyCells.get((int) (Math.random() * emptyCells.size()));
+        this.completedGrid.setCell(cell[0], cell[1], solutionGrid[cell[0]][cell[1]]);
 
         this.availableHints.set(availableHints.get() - 1);
     }
