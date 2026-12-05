@@ -11,8 +11,8 @@ import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
 import javafx.collections.ListChangeListener;
 import javafx.event.Event;
-import javafx.scene.Scene;
 import javafx.fxml.FXML;
+import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
 import javafx.scene.control.ButtonBar;
@@ -70,6 +70,7 @@ public class MainWindowController {
     private Timeline timer;
     private int secondsElapsed;
     private TextField lastFocused;
+    private int valueBeforeEdit = 0;   // value of the focused cell before the player changes it
     private GridPanelView gridPanelView;
 
     private static final String LIGHT_THEME = "/start/light-theme.css";
@@ -120,6 +121,7 @@ public class MainWindowController {
                 textField.focusedProperty().addListener((obs, oldValue, newValue) -> {
                     if (newValue) {
                         lastFocused = textField;
+                        refreshValueBeforeEdit();
                     }
                 });
             }
@@ -232,6 +234,7 @@ public class MainWindowController {
     private void handleUndo() {
         try {
             puzzleController.undo();
+            refreshValueBeforeEdit();
         } catch (Exception e) {
             new Alert(Alert.AlertType.ERROR, e.getMessage()).showAndWait();
         }
@@ -240,6 +243,7 @@ public class MainWindowController {
     private void handleRedo() {
         try {
             puzzleController.redo();
+            refreshValueBeforeEdit();
         } catch (Exception e) {
             new Alert(Alert.AlertType.ERROR, e.getMessage()).showAndWait();
         }
@@ -356,22 +360,21 @@ public class MainWindowController {
         });
     }
 
-    private void handleButtonInput(Event event) {
+        private void handleButtonInput(Event event) {
         Button source = (Button) event.getSource();
-        if (source.getText().equals("X")) {
-            if (lastFocused != null) {
-                lastFocused.clear();
-            }
+        if (lastFocused == null || !lastFocused.isEditable()) {
             return;
         }
-        int value = Integer.parseInt(source.getText());
-        if (lastFocused != null && lastFocused.isEditable()) {
-            int row = GridPane.getRowIndex(lastFocused);
-            int col = GridPane.getColumnIndex(lastFocused);
-            lastFocused.setText(String.valueOf(value));
-            lastFocused.requestFocus();
-            puzzleController.addCell(row, col, value);
+        int row = GridPane.getRowIndex(lastFocused);
+        int col = GridPane.getColumnIndex(lastFocused);
+        lastFocused.requestFocus();   // focus first, so valueBeforeEdit holds the OLD value
+        int newValue = source.getText().equals("X") ? 0 : Integer.parseInt(source.getText());
+        if (newValue == 0) {
+            lastFocused.clear();
+        } else {
+            lastFocused.setText(String.valueOf(newValue));
         }
+        recordChange(row, col, newValue);
     }
 
     public void handleArrowKeys(KeyEvent event) {
@@ -393,19 +396,35 @@ public class MainWindowController {
         }
     }
 
-    public void handleCellInput(Event event) {
+        public void handleCellInput(Event event) {
         TextField source = (TextField) event.getSource();
         source.requestFocus();
-        int row = GridPane.getRowIndex(source);
-        int col = GridPane.getColumnIndex(source);
-        if (source.getText().isEmpty() || !source.getText().matches("[0-9]")) {
-            source.clear();
-            event.consume();
+        if (!source.isEditable()) {
             return;
         }
-        if (source.isEditable()) {
-            int value = Integer.parseInt(source.getText());
-            puzzleController.addCell(row, col, value);
+        int row = GridPane.getRowIndex(source);
+        int col = GridPane.getColumnIndex(source);
+        String text = source.getText();
+        int newValue = text.matches("[1-9]") ? Integer.parseInt(text) : 0;
+        if (newValue == 0) {
+            source.clear();
+        }
+        recordChange(row, col, newValue);
+    }
+
+    // Records one undoable change, only if the value really changed (arrow keys change nothing)
+    private void recordChange(int row, int col, int newValue) {
+        if (newValue == valueBeforeEdit) {
+            return;
+        }
+        puzzleController.addCell(row, col, valueBeforeEdit, newValue);
+        valueBeforeEdit = newValue;
+    }
+
+    // Reads the focused cell's current value from the model
+    private void refreshValueBeforeEdit() {
+        if (lastFocused != null) {
+            valueBeforeEdit = puzzleController.getCell(GridPane.getRowIndex(lastFocused), GridPane.getColumnIndex(lastFocused));
         }
     }
 

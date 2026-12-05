@@ -1,12 +1,12 @@
 package controller;
 
+import java.util.Stack;
+
 import controller.undoredo.CompleteCellAction;
 import controller.undoredo.IAction;
 import model.entity.Puzzle;
 import model.grid.PuzzleGrid;
 import model.grid.SolutionGrid;
-
-import java.util.Stack;
 
 public class PuzzleController {
     private Stack<IAction> undoStack;
@@ -23,9 +23,9 @@ public class PuzzleController {
         redoStack = new Stack<>();
     }
 
-    public void addCell(int row, int col, int value) {
-        puzzle.addCell(row, col, value);
-        undoStack.push(new CompleteCellAction(row, col, value, this));
+    public void addCell(int row, int col, int oldValue, int newValue) {
+        puzzle.addCell(row, col, newValue);
+        undoStack.push(new CompleteCellAction(row, col, oldValue, newValue, this));
         redoStack.clear();
     }
 
@@ -38,7 +38,7 @@ public class PuzzleController {
     }
 
     public void undo() {
-        if (!undoStack.isEmpty()) { //TODO: repair undo --> when undo is called, the undo operation adds the cleared element to the stack
+        if (!undoStack.isEmpty()) { 
             IAction action = undoStack.pop();
             action.undo();
             redoStack.push(action);
