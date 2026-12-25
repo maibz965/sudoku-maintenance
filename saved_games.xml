@@ -42,8 +42,8 @@
     </completed_grid>
     <is_solved>false  </is_solved>
     <pencil_mode>false  </pencil_mode>
-    <name>game 1              </name>
-    <date_time>2026-12-04 21:13:47.089096104              </date_time>
+    <name>game 1        </name>
+    <date_time>2026-12-04 21:13:47.089096104        </date_time>
     <available_hints>3  </available_hints>
   </puzzle>
   <puzzle>
@@ -88,8 +88,8 @@
     </completed_grid>
     <is_solved>false  </is_solved>
     <pencil_mode>false  </pencil_mode>
-    <name>game 1            </name>
-    <date_time>2026-12-04 21:14:04.833984674            </date_time>
+    <name>game 1      </name>
+    <date_time>2026-12-04 21:14:04.833984674      </date_time>
     <available_hints>3  </available_hints>
   </puzzle>
   <puzzle>
@@ -134,8 +134,8 @@
     </completed_grid>
     <is_solved>false  </is_solved>
     <pencil_mode>false  </pencil_mode>
-    <name>1          </name>
-    <date_time>2026-12-05 00:04:36.032111692          </date_time>
+    <name>1    </name>
+    <date_time>2026-12-05 00:04:36.032111692    </date_time>
     <available_hints>3  </available_hints>
   </puzzle>
   <puzzle>
@@ -180,192 +180,8 @@
     </completed_grid>
     <is_solved>false  </is_solved>
     <pencil_mode>false  </pencil_mode>
-    <name>        </name>
-    <date_time>2026-12-05 00:06:23.317099377        </date_time>
+    <name>  </name>
+    <date_time>2026-12-05 00:06:23.317099377  </date_time>
     <available_hints>5  </available_hints>
-  </puzzle>
-  <puzzle>
-    <puzzle_grid>
-  <grid>
-    <row>2 0 0 0 0 7 3 1 8  </row>
-    <row>0 3 4 0 5 8 6 7 9  </row>
-    <row>0 7 8 1 3 9 2 0 0  </row>
-    <row>0 0 2 0 6 5 8 0 7  </row>
-    <row>0 6 0 8 9 1 0 2 3  </row>
-    <row>8 9 5 3 7 2 1 0 0  </row>
-    <row>5 2 0 7 0 4 0 0 6  </row>
-    <row>7 8 0 0 1 6 0 5 2  </row>
-    <row>9 4 0 0 2 0 0 0 0  </row>
-  </grid>
-    </puzzle_grid>
-    <solution_grid>
-  <grid>
-    <row>2 5 9 6 4 7 3 1 8  </row>
-    <row>1 3 4 2 5 8 6 7 9  </row>
-    <row>6 7 8 1 3 9 2 4 5  </row>
-    <row>3 1 2 4 6 5 8 9 7  </row>
-    <row>4 6 7 8 9 1 5 2 3  </row>
-    <row>8 9 5 3 7 2 1 6 4  </row>
-    <row>5 2 1 7 8 4 9 3 6  </row>
-    <row>7 8 3 9 1 6 4 5 2  </row>
-    <row>9 4 6 5 2 3 7 8 1  </row>
-  </grid>
-    </solution_grid>
-    <completed_grid>
-      <grid>
-        <row>2 4 0 0 0 7 3 1 8  </row>
-        <row>0 3 4 0 5 8 6 7 9  </row>
-        <row>0 7 8 1 3 9 2 0 0  </row>
-        <row>0 6 2 9 6 5 8 0 7  </row>
-        <row>0 6 8 8 9 1 9 2 3  </row>
-        <row>8 9 5 3 7 2 1 0 0  </row>
-        <row>5 2 0 7 0 4 0 0 6  </row>
-        <row>7 8 0 0 1 6 4 5 2  </row>
-        <row>9 4 0 0 2 0 0 0 0  </row>
-      </grid>
-    </completed_grid>
-    <is_solved>false  </is_solved>
-    <pencil_mode>false  </pencil_mode>
-    <name>Hanif-test      </name>
-    <date_time>2026-12-05 15:42:55.365077      </date_time>
-    <available_hints>3  </available_hints>
-  </puzzle>
-  <puzzle>
-    <puzzle_grid>
-  <grid>
-    <row>2 0 0 0 0 7 3 1 8  </row>
-    <row>0 3 4 0 5 8 6 7 9  </row>
-    <row>0 7 8 1 3 9 2 0 0  </row>
-    <row>0 0 2 0 6 5 8 0 7  </row>
-    <row>0 6 0 8 9 1 0 2 3  </row>
-    <row>8 9 5 3 7 2 1 0 0  </row>
-    <row>5 2 0 7 0 4 0 0 6  </row>
-    <row>7 8 0 0 1 6 0 5 2  </row>
-    <row>9 4 0 0 2 0 0 0 0  </row>
-  </grid>
-    </puzzle_grid>
-    <solution_grid>
-  <grid>
-    <row>2 5 9 6 4 7 3 1 8  </row>
-    <row>1 3 4 2 5 8 6 7 9  </row>
-    <row>6 7 8 1 3 9 2 4 5  </row>
-    <row>3 1 2 4 6 5 8 9 7  </row>
-    <row>4 6 7 8 9 1 5 2 3  </row>
-    <row>8 9 5 3 7 2 1 6 4  </row>
-    <row>5 2 1 7 8 4 9 3 6  </row>
-    <row>7 8 3 9 1 6 4 5 2  </row>
-    <row>9 4 6 5 2 3 7 8 1  </row>
-  </grid>
-    </solution_grid>
-    <completed_grid>
-      <grid>
-        <row>2 4 0 0 0 7 3 1 8  </row>
-        <row>0 3 4 0 5 8 6 7 9  </row>
-        <row>0 7 8 1 3 9 2 0 0  </row>
-        <row>0 6 2 9 6 5 8 0 7  </row>
-        <row>0 6 8 8 9 1 9 2 3  </row>
-        <row>8 9 5 3 7 2 1 0 0  </row>
-        <row>5 2 0 7 0 4 0 0 6  </row>
-        <row>7 8 0 0 1 6 4 5 2  </row>
-        <row>9 4 0 0 2 0 0 0 0  </row>
-      </grid>
-    </completed_grid>
-    <is_solved>false  </is_solved>
-    <pencil_mode>false  </pencil_mode>
-    <name>hanif    </name>
-    <date_time>2026-12-05 15:43:12.683819    </date_time>
-    <available_hints>3  </available_hints>
-  </puzzle>
-  <puzzle>
-    <puzzle_grid>
-  <grid>
-    <row>1 0 5 8 6 7 3 9 0  </row>
-    <row>3 4 0 1 0 0 5 0 8  </row>
-    <row>0 8 0 3 4 5 1 2 6  </row>
-    <row>0 0 0 0 5 0 0 8 9  </row>
-    <row>4 0 0 2 9 0 6 1 0  </row>
-    <row>0 0 0 0 1 0 0 4 5  </row>
-    <row>0 3 0 9 7 4 8 6 2  </row>
-    <row>8 7 0 6 0 0 9 0 1  </row>
-    <row>9 0 2 5 8 1 4 3 0  </row>
-  </grid>
-    </puzzle_grid>
-    <solution_grid>
-  <grid>
-    <row>1 2 5 8 6 7 3 9 4  </row>
-    <row>3 4 6 1 2 9 5 7 8  </row>
-    <row>7 8 9 3 4 5 1 2 6  </row>
-    <row>2 1 3 4 5 6 7 8 9  </row>
-    <row>4 5 7 2 9 8 6 1 3  </row>
-    <row>6 9 8 7 1 3 2 4 5  </row>
-    <row>5 3 1 9 7 4 8 6 2  </row>
-    <row>8 7 4 6 3 2 9 5 1  </row>
-    <row>9 6 2 5 8 1 4 3 7  </row>
-  </grid>
-    </solution_grid>
-    <completed_grid>
-      <grid>
-        <row>1 0 5 8 6 7 3 9 0  </row>
-        <row>3 4 0 1 0 0 5 0 8  </row>
-        <row>0 8 0 3 4 5 1 2 6  </row>
-        <row>0 0 0 0 5 0 9 8 9  </row>
-        <row>4 0 0 2 9 9 6 1 0  </row>
-        <row>0 0 0 0 1 0 0 4 5  </row>
-        <row>0 3 0 9 7 4 8 6 2  </row>
-        <row>8 7 0 6 0 0 9 0 1  </row>
-        <row>9 0 2 5 8 1 4 3 0  </row>
-      </grid>
-    </completed_grid>
-    <is_solved>false  </is_solved>
-    <pencil_mode>false  </pencil_mode>
-    <name>  <hanifhaidar  </name>
-    <date_time>2026-12-05 16:23:01.108041  </date_time>
-    <available_hints>3  </available_hints>
-  </puzzle>
-  <puzzle>
-    <puzzle_grid>
-  <grid>
-    <row>1 0 5 8 6 7 3 9 0  </row>
-    <row>3 4 0 1 0 0 5 0 8  </row>
-    <row>0 8 0 3 4 5 1 2 6  </row>
-    <row>0 0 0 0 5 0 0 8 9  </row>
-    <row>4 0 0 2 9 0 6 1 0  </row>
-    <row>0 0 0 0 1 0 0 4 5  </row>
-    <row>0 3 0 9 7 4 8 6 2  </row>
-    <row>8 7 0 6 0 0 9 0 1  </row>
-    <row>9 0 2 5 8 1 4 3 0  </row>
-  </grid>
-    </puzzle_grid>
-    <solution_grid>
-  <grid>
-    <row>1 2 5 8 6 7 3 9 4  </row>
-    <row>3 4 6 1 2 9 5 7 8  </row>
-    <row>7 8 9 3 4 5 1 2 6  </row>
-    <row>2 1 3 4 5 6 7 8 9  </row>
-    <row>4 5 7 2 9 8 6 1 3  </row>
-    <row>6 9 8 7 1 3 2 4 5  </row>
-    <row>5 3 1 9 7 4 8 6 2  </row>
-    <row>8 7 4 6 3 2 9 5 1  </row>
-    <row>9 6 2 5 8 1 4 3 7  </row>
-  </grid>
-    </solution_grid>
-    <completed_grid>
-      <grid>
-        <row>1 0 5 8 6 7 3 9 0  </row>
-        <row>3 4 0 1 0 0 5 0 8  </row>
-        <row>0 8 0 3 4 5 1 2 6  </row>
-        <row>0 0 0 0 5 0 9 8 9  </row>
-        <row>4 0 0 2 9 9 6 1 0  </row>
-        <row>0 0 0 0 1 0 0 4 5  </row>
-        <row>0 3 0 9 7 4 8 6 2  </row>
-        <row>8 7 0 6 0 0 9 0 1  </row>
-        <row>9 0 2 5 8 1 4 3 0  </row>
-      </grid>
-    </completed_grid>
-    <is_solved>false  </is_solved>
-    <pencil_mode>false  </pencil_mode>
-    <name>  <hanifhaidar  </name>
-    <date_time>2026-12-05 16:23:01.108041  </date_time>
-    <available_hints>3  </available_hints>
   </puzzle>
 </puzzles>

@@ -1,7 +1,0 @@
-[Fatal Error] saved_games.xml:48:20: The entity name must immediately follow the '&' in the entity reference.
-PASS Load explains the problem | dialog: "saved_games.xml is damaged and could not be read. The file was not changed. Move or repair it, then try again."
-[Fatal Error] saved_games.xml:48:20: The entity name must immediately follow the '&' in the entity reference.
-PASS Save keeps the damaged file | file unchanged=true, dialog: "saved_games.xml is damaged and could not be read. The file was not changed. Move or repair it, then try again."
-Cell [0,0] changed from 0 to 2
-PASS Both games are kept | games in file=2
-PASS The name and board load back | name="Tom & Jerry <3", cell=2 (expected 2)
