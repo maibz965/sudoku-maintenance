@@ -51,7 +51,7 @@ public class Repository implements IRepository {
             }
             writer.write("</puzzles>");
         } catch (IOException e) {
-            e.printStackTrace();
+            throw new UncheckedIOException("The game could not be saved to " + fileName + ".", e);
         }
     }
 
