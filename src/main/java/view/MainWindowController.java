@@ -4,7 +4,9 @@ import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
+import java.io.UncheckedIOException;
 import java.net.URL;
+import java.util.Optional;
 
 import controller.PuzzleController;
 import javafx.animation.KeyFrame;
@@ -194,7 +196,8 @@ public class MainWindowController {
         showHintBtn.setDisable(false);
     }
 
-    private void handleSave() {
+    // Returns true only if the game was really written to the file
+    private boolean handleSave() {
         try {
             repository.load();
         } catch (IllegalArgumentException ignored) {
@@ -202,7 +205,7 @@ public class MainWindowController {
         } catch (IllegalStateException e) {
             // saving now would overwrite the games that are still in the damaged file
             new Alert(Alert.AlertType.ERROR, e.getMessage()).showAndWait();
-            return;
+            return false;
         }
         Window window = saveGameBtn.getScene().getWindow();
         TextInputDialog dialog = new TextInputDialog();
@@ -210,11 +213,19 @@ public class MainWindowController {
         dialog.setTitle("Save Game");
         dialog.setHeaderText("Enter the name of the saved game");
         dialog.setContentText("Name:");
-        dialog.showAndWait().ifPresent(name -> {
-            puzzleController.updatePuzzle(name);
-            repository.addPuzzleState(puzzleController.getPuzzle());
+        Optional<String> name = dialog.showAndWait();
+        if (name.isEmpty()) {
+            return false;
+        }
+        puzzleController.updatePuzzle(name.get());
+        repository.addPuzzleState(puzzleController.getPuzzle());
+        try {
             repository.save();
-        });
+        } catch (UncheckedIOException e) {
+            new Alert(Alert.AlertType.ERROR, e.getMessage()).showAndWait();
+            return false;
+        }
+        return true;
     }
 
     private void handleLoad() {
@@ -358,8 +369,9 @@ public class MainWindowController {
         );
         alert.showAndWait().ifPresent(buttonType -> {
             if (buttonType.getText().equals("Save")) {
-                handleSave();
-                System.exit(0);
+                if (handleSave()) {
+                    System.exit(0);
+                }
             } else if (buttonType.getText().equals("Exit")) {
                 System.exit(0);
             }
