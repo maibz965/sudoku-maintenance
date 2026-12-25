@@ -197,7 +197,13 @@ public class MainWindowController {
     private void handleSave() {
         try {
             repository.load();
-        } catch (IllegalArgumentException ignored) {}
+        } catch (IllegalArgumentException ignored) {
+            // empty file: there are no older games to keep
+        } catch (IllegalStateException e) {
+            // saving now would overwrite the games that are still in the damaged file
+            new Alert(Alert.AlertType.ERROR, e.getMessage()).showAndWait();
+            return;
+        }
         Window window = saveGameBtn.getScene().getWindow();
         TextInputDialog dialog = new TextInputDialog();
         dialog.initOwner(window);
@@ -226,7 +232,7 @@ public class MainWindowController {
                 gridPanelView.setPuzzle(puzzle);
                 setupGrid();
             });
-        } catch (IllegalArgumentException e) {
+        } catch (IllegalArgumentException | IllegalStateException e) {
             new Alert(Alert.AlertType.ERROR, e.getMessage()).showAndWait();
         }
     }

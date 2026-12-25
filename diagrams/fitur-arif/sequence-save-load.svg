@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1340" viewBox="0 0 1400 1340" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><defs><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b6b6b"/></marker><marker id="openg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#6b6b6b" stroke-width="1.3"/></marker><marker id="trig" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#6b6b6b" stroke-width="1.1"/></marker><marker id="diag" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#6b6b6b" stroke="#6b6b6b" stroke-width="1.1"/></marker><marker id="aggg" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#fff" stroke="#6b6b6b" stroke-width="1.1"/></marker><marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc3c3d"/></marker><marker id="openr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#dc3c3d" stroke-width="1.3"/></marker><marker id="trir" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#dc3c3d" stroke-width="1.1"/></marker><marker id="diar" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#dc3c3d" stroke="#dc3c3d" stroke-width="1.1"/></marker><marker id="aggr" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#fff" stroke="#dc3c3d" stroke-width="1.1"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="30" y="36" font-size="20" font-weight="600" text-anchor="start" fill="#191919">Sequence diagram B: save a game, then load it</text>
+<text x="30" y="58" font-size="13" font-weight="400" text-anchor="start" fill="#666666">Red = the view calls the repository directly, skipping the controller.</text>
+<path d="M100 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="14" y="82" width="172" height="42" rx="6" fill="#f2f2f2" stroke="#777777" stroke-width="1.3"/>
+<text x="100.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">Player</text>
+<path d="M300 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="214" y="82" width="172" height="42" rx="6" fill="#e6f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="300.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">MainWindowController</text>
+<path d="M500 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="414" y="82" width="172" height="42" rx="6" fill="#fdeee4" stroke="#d9601f" stroke-width="1.3"/>
+<text x="500.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">PuzzleController</text>
+<path d="M700 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="614" y="82" width="172" height="42" rx="6" fill="#e6f0fc" stroke="#257de0" stroke-width="1.3"/>
+<text x="700.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">GridPanelView</text>
+<path d="M900 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="814" y="82" width="172" height="42" rx="6" fill="#efebfc" stroke="#6a4ce2" stroke-width="1.3"/>
+<text x="900.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">Repository</text>
+<path d="M1100 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="1014" y="82" width="172" height="42" rx="6" fill="#e3f6f1" stroke="#008f73" stroke-width="1.3"/>
+<text x="1100.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">Puzzle</text>
+<path d="M1300 125V1300" stroke="#b5b5b5" stroke-dasharray="5 5"/>
+<rect x="1214" y="82" width="172" height="42" rx="6" fill="#fff7df" stroke="#b98200" stroke-width="1.3"/>
+<text x="1300.0" y="108.0" font-size="13" font-weight="600" text-anchor="middle" fill="#191919">saved_games.xml</text>
+<rect x="14" y="153" width="1372" height="26" rx="6" fill="#ececec" stroke="#ececec" stroke-width="1.3"/>
+<text x="26" y="171" font-size="13" font-weight="600" text-anchor="start" fill="#191919">Save</text>
+<path d="M100.0 213.0 L298.0 213.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 251.0 L898.0 251.0" fill="none" stroke="#dc3c3d" stroke-width="1.5" marker-end="url(#arrr)"/>
+<path d="M900.0 289.0 L1298.0 289.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<rect x="797.0" y="309" width="206" height="31" rx="3" fill="#fff7df" stroke="#b98200" stroke-width="1.3"/>
+<text x="807.0" y="327" font-size="12" font-weight="400" text-anchor="start" fill="#191919">Empty file: exception is ignored</text>
+<path d="M100.0 370.0 L298.0 370.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 408.0 L498.0 408.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M500.0 446.0 L1098.0 446.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 484.0 L898.0 484.0" fill="none" stroke="#dc3c3d" stroke-width="1.5" marker-end="url(#arrr)"/>
+<path d="M300.0 522.0 L898.0 522.0" fill="none" stroke="#dc3c3d" stroke-width="1.5" marker-end="url(#arrr)"/>
+<path d="M900.0 588.0 L1098.0 588.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M1100.0 626.0 L902.0 626.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<path d="M900.0 664.0 L1298.0 664.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<rect x="805" y="554" width="590" height="134" rx="3" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<rect x="14" y="704" width="1372" height="26" rx="6" fill="#ececec" stroke="#ececec" stroke-width="1.3"/>
+<text x="26" y="722" font-size="13" font-weight="600" text-anchor="start" fill="#191919">Load</text>
+<path d="M100.0 764.0 L298.0 764.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 802.0 L898.0 802.0" fill="none" stroke="#dc3c3d" stroke-width="1.5" marker-end="url(#arrr)"/>
+<path d="M900.0 840.0 L1298.0 840.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M900.0 906.0 L1098.0 906.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M900.0 944.0 L1098.0 944.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M1100.0 982.0 L1134.0 982.0 L1134.0 1000.0 L1103.0 1000.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<rect x="805" y="872" width="590" height="142" rx="3" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<path d="M300.0 1042.0 L898.0 1042.0" fill="none" stroke="#dc3c3d" stroke-width="1.5" marker-end="url(#arrr)"/>
+<path d="M100.0 1080.0 L298.0 1080.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 1118.0 L498.0 1118.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 1156.0 L698.0 1156.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 1194.0 L334.0 1194.0 L334.0 1212.0 L303.0 1212.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<path d="M300.0 1240.0 L698.0 1240.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#arrg)"/>
+<rect x="547.0" y="1260" width="306" height="31" rx="3" fill="#fff7df" stroke="#b98200" stroke-width="1.3"/>
+<text x="557.0" y="1278" font-size="12" font-weight="400" text-anchor="start" fill="#191919">Known bug D3: this adds a second set of 81 cells</text>
+<text x="200.0" y="206" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">click → handleSave()</text>
+<text x="600.0" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">load() existing saves</text>
+<text x="1100.0" y="282" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">read and parse</text>
+<text x="200.0" y="363" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">enters a name</text>
+<text x="400.0" y="401" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">updatePuzzle(name)</text>
+<text x="800.0" y="439" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">setName(name), setDateTime()</text>
+<text x="600.0" y="477" font-size="12" font-weight="600" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">addPuzzleState(puzzle)</text>
+<text x="600.0" y="515" font-size="12" font-weight="600" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">save()</text>
+<text x="1000.0" y="581" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">saveState()</text>
+<text x="1000.0" y="619" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">XML text</text>
+<text x="1100.0" y="657" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">write</text>
+<text x="813" y="569" font-size="11.5" font-weight="600" text-anchor="start" fill="#666666" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">loop: each puzzle</text>
+<text x="200.0" y="757" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">click → handleLoad()</text>
+<text x="600.0" y="795" font-size="12" font-weight="600" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">load()</text>
+<text x="1100.0" y="833" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">read and parse</text>
+<text x="1000.0" y="899" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">new Puzzle()</text>
+<text x="1000.0" y="937" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">loadState(element)</text>
+<text x="1142" y="995" font-size="12" font-weight="400" text-anchor="start" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">parseGrid() × 3</text>
+<text x="813" y="887" font-size="11.5" font-weight="600" text-anchor="start" fill="#666666" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">loop: each saved puzzle</text>
+<text x="600.0" y="1035" font-size="12" font-weight="600" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">getPuzzleStates()</text>
+<text x="200.0" y="1073" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">picks a game</text>
+<text x="400.0" y="1111" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">setPuzzle(puzzle)</text>
+<text x="500.0" y="1149" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">setPuzzle(puzzle)</text>
+<text x="342" y="1207" font-size="12" font-weight="400" text-anchor="start" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">setupGrid()</text>
+<text x="500.0" y="1233" font-size="12" font-weight="400" text-anchor="middle" fill="#191919" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">new GridPanelView(puzzle, this)</text></svg>

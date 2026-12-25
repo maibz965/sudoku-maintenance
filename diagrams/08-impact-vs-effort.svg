@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><defs><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b6b6b"/></marker><marker id="openg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#6b6b6b" stroke-width="1.3"/></marker><marker id="trig" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#6b6b6b" stroke-width="1.1"/></marker><marker id="diag" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#6b6b6b" stroke="#6b6b6b" stroke-width="1.1"/></marker><marker id="aggg" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#fff" stroke="#6b6b6b" stroke-width="1.1"/></marker><marker id="arrr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc3c3d"/></marker><marker id="openr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#dc3c3d" stroke-width="1.3"/></marker><marker id="trir" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#dc3c3d" stroke-width="1.1"/></marker><marker id="diar" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#dc3c3d" stroke="#dc3c3d" stroke-width="1.1"/></marker><marker id="aggr" viewBox="0 0 18 10" refX="17" refY="5" markerWidth="13" markerHeight="8" orient="auto-start-reverse"><path d="M1 5L9 1L17 5L9 9z" fill="#fff" stroke="#dc3c3d" stroke-width="1.1"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="30" y="36" font-size="20" font-weight="600" text-anchor="start" fill="#191919">Fix priority: impact and effort</text>
+<text x="30" y="58" font-size="13" font-weight="400" text-anchor="start" fill="#666666">Positions are a suggested starting point, not measurements. Agree on them as a team.</text>
+<rect x="80" y="85" width="420.0" height="245.0" rx="0" fill="#eaf6ee" stroke="none" stroke-width="1.3"/>
+<rect x="80" y="85" width="840" height="490" rx="0" fill="none" stroke="#9a9a9a" stroke-width="1.3"/>
+<path d="M500.0 85v490M80 330.0h840" stroke="#d0d0d0"/>
+<text x="92" y="107" font-size="14" font-weight="600" text-anchor="start" fill="#666666">Do first</text>
+<text x="512.0" y="107" font-size="14" font-weight="600" text-anchor="start" fill="#666666">Plan carefully</text>
+<text x="92" y="352.0" font-size="14" font-weight="600" text-anchor="start" fill="#666666">Quick clean-up</text>
+<text x="512.0" y="352.0" font-size="14" font-weight="600" text-anchor="start" fill="#666666">Later</text>
+<text x="500.0" y="610" font-size="13" font-weight="400" text-anchor="middle" fill="#191919">Effort  (low → high)</text>
+<text transform="translate(50 330.0) rotate(-90)" font-size="13" text-anchor="middle" fill="#191919">Impact  (low → high)</text>
+<circle cx="416.0" cy="124.19999999999999" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="404.0" y="128.2" font-size="12.5" font-weight="400" text-anchor="end" fill="#191919">Add unit tests</text>
+<circle cx="264.8" cy="232.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="276.8" y="236.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Remove duplicate XML code</text>
+<circle cx="584.0" cy="202.60000000000002" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="596.0" y="206.60000000000002" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Send view calls through the controller</text>
+<circle cx="684.8" cy="134.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="696.8" y="138.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Split MainWindowController</text>
+<circle cx="306.8" cy="398.6" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="318.8" y="402.6" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Add a GRID_SIZE constant</text>
+<circle cx="130.4" cy="442.7" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="142.4" y="446.7" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Remove jdk.compiler</text>
+<circle cx="189.2" cy="496.6" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="201.2" y="500.6" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Delete unused code</text>
+<circle cx="122.0" cy="545.6" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="134.0" y="549.6" font-size="12.5" font-weight="400" text-anchor="start" fill="#191919">Use normal imports</text></svg>
