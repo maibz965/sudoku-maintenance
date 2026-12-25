@@ -68,16 +68,21 @@ public class Repository implements IRepository {
             Document doc = builder.parse(new File(fileName));
 
             NodeList puzzleNodes = doc.getElementsByTagName("puzzle");
-            puzzles.clear();
+            List<Puzzle> loaded = new ArrayList<>();
 
             for (int i = 0; i < puzzleNodes.getLength(); i++) {
                 Element puzzleElement = (Element) puzzleNodes.item(i);
                 Puzzle puzzle = new Puzzle();
                 puzzle.loadState(puzzleElement);
-                puzzles.add(puzzle);
+                loaded.add(puzzle);
             }
+
+            // replace the list only after every game was read successfully
+            puzzles.clear();
+            puzzles.addAll(loaded);
         } catch (Exception e) {
-            e.printStackTrace();
+            throw new IllegalStateException(fileName + " is damaged and could not be read. "
+                    + "The file was not changed. Move or repair it, then try again.", e);
         }
     }
 }

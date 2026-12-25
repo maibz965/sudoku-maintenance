@@ -80,7 +80,7 @@ public class Puzzle {
                 "  <completed_grid>\n" + completedGrid.toXML() + "  </completed_grid>\n" +
                 "  <is_solved>" + isSolved + "</is_solved>\n" +
                 "  <pencil_mode>" + pencilMode + "</pencil_mode>\n" +
-                "  <name>" + name + "</name>\n" +
+                "  <name>" + escapeXml(name) + "</name>\n" +
                 "  <date_time>" + dateTime + "</date_time>\n" +
                 "  <available_hints>" + availableHints.get() + "</available_hints>\n" +
                 "</puzzle>\n";
@@ -127,6 +127,11 @@ public class Puzzle {
         this.completedGrid.setCell(cell[0], cell[1], solutionGrid[cell[0]][cell[1]]);
 
         this.availableHints.set(availableHints.get() - 1);
+    }
+
+    // & and < have a special meaning in XML, so a name containing them would break the file
+    private static String escapeXml(String text) {
+        return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;");
     }
 
     private String getElementText(Element parent, String tagName) {
